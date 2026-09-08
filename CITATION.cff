@@ -12,7 +12,7 @@ abstract: >-
 type: software
 license: MIT
 version: "1.1"
-date-released: "2026-07-29"
+date-released: "2026-08-09"
 repository-code: "https://github.com/felipepapani/Paper-CBEB"
 keywords:
   - recurrence quantification analysis
