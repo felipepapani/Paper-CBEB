@@ -11,7 +11,7 @@ abstract: >-
   and the HRV/Takens versus amplitude contrast).
 type: software
 license: MIT
-version: 1.0.0
+version: "1.1"
 date-released: "2026-07-29"
 repository-code: "https://github.com/felipepapani/Paper-CBEB"
 keywords:
