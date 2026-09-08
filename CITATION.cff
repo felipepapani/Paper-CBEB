@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the paper and this repository."
+title: "RQA of the ECG for Ventricular Fibrillation — SDDB: reproducibility code"
+abstract: >-
+  Reproducibility code for the CBEB 2026 manuscript "A Short-Scale Transition
+  into Ventricular Fibrillation: Amplitude and Heart-Rate Variability Recurrence
+  Contrast". Applies Recurrence Quantification Analysis to electrocardiographic
+  recordings from the Sudden Cardiac Death Holter Database (SDDB), together with
+  the reviewer-requested control analyses (multiplicity correction, prospective
+  detector, leave-one-patient-out selection, negative controls, onset robustness,
+  and the HRV/Takens versus amplitude contrast).
+type: software
+license: MIT
+version: 1.0.0
+date-released: "2026-07-29"
+repository-code: "https://github.com/felipepapani/Paper-CBEB"
+keywords:
+  - recurrence quantification analysis
+  - electrocardiogram
+  - ventricular fibrillation
+  - heart rate variability
+  - sudden cardiac death
+  - nonlinear time series analysis
+authors:
+  - family-names: "Papani"
+    given-names: "F. G."
+  - family-names: "Nunes"
+    given-names: "H. H. B."
+  - family-names: "Soriano"
+    given-names: "D. C."
+  - family-names: "Sales"
+    given-names: "F. J. R."
+preferred-citation:
+  type: conference-paper
+  title: >-
+    A Short-Scale Transition into Ventricular Fibrillation: Amplitude and
+    Heart-Rate Variability Recurrence Contrast
+  year: 2026
+  collection-title: "XXX Congresso Brasileiro de Engenharia Biomédica (CBEB 2026)"
+  authors:
+    - family-names: "Papani"
+      given-names: "F. G."
+    - family-names: "Nunes"
+      given-names: "H. H. B."
+    - family-names: "Soriano"
+      given-names: "D. C."
+    - family-names: "Sales"
+      given-names: "F. J. R."
