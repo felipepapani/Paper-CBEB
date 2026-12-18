@@ -2,7 +2,7 @@
 
 Reproducibility code for the CBEB 2026 manuscript:
 
-> **A Short-Scale Transition into Ventricular Fibrillation: Amplitude and Heart-Rate Variability Recurrence Contrast**
+> **A Short-Scale Transition into Ventricular Fibrillation: Recurrence Quantification and the Limits of Minute-Scale Anticipation**
 > F. G. Papani, H. H. B. Nunes, D. C. Soriano, F. J. R. Sales.
 
 This repository contains the analysis pipeline that applies Recurrence
@@ -13,7 +13,10 @@ control analyses.
 ## What is here
 
 - `Code_reproducibility.ipynb` — the full pipeline, from raw ECG to the figures
-  and effect sizes reported in the paper.
+  and effect sizes reported in the paper, saved with all cell outputs (about 20 MB).
+- `Code_reproducibility_clean.ipynb` — the same pipeline without the saved outputs.
+  It is lighter and easier to read or rerun; open the full notebook to see the
+  results without running anything.
 - `R4_contraste_mesmos_7.py` — recomputes the amplitude-domain paired Cohen's *d*
   restricted to the seven HRV-arm patients (control for the domain contrast).
 - `R5_verificar_ritmo.py` — reads the rhythm annotations in the final 30 s before

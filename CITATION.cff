@@ -3,8 +3,8 @@ message: "If you use this software, please cite both the paper and this reposito
 title: "RQA of the ECG for Ventricular Fibrillation — SDDB: reproducibility code"
 abstract: >-
   Reproducibility code for the CBEB 2026 manuscript "A Short-Scale Transition
-  into Ventricular Fibrillation: Amplitude and Heart-Rate Variability Recurrence
-  Contrast". Applies Recurrence Quantification Analysis to electrocardiographic
+  into Ventricular Fibrillation: Recurrence Quantification and the Limits of
+  Minute-Scale Anticipation". Applies Recurrence Quantification Analysis to electrocardiographic
   recordings from the Sudden Cardiac Death Holter Database (SDDB), together with
   the reviewer-requested control analyses (multiplicity correction, prospective
   detector, leave-one-patient-out selection, negative controls, onset robustness,
@@ -33,8 +33,8 @@ authors:
 preferred-citation:
   type: conference-paper
   title: >-
-    A Short-Scale Transition into Ventricular Fibrillation: Amplitude and
-    Heart-Rate Variability Recurrence Contrast
+    A Short-Scale Transition into Ventricular Fibrillation: Recurrence
+    Quantification and the Limits of Minute-Scale Anticipation
   year: 2026
   collection-title: "XXX Congresso Brasileiro de Engenharia Biomédica (CBEB 2026)"
   authors:
